@@ -35,4 +35,6 @@ Other:
 * Glide
 
 # Weakness of the current project
-* 
+* Instead of Navigation and fragments, used only activities
+* No dark mode
+* No landscape mode
