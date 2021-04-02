@@ -34,6 +34,11 @@ Firebase:
 Other:
 * Glide
 
+# Strengths of the current project
+* MVVM architecture
+* Used almost all main Jetpack components
+* Hilt DI
+
 # Weakness of the current project
 * Instead of Navigation and fragments, used only activities
 * No dark mode
