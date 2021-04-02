@@ -1,27 +1,38 @@
+Info for README.md
+
 # Features that used in this project:
-- View Binding 
-- JetPack DataStore - instead of SharedPreferences
-- ViewModel
-implementation "androidx.lifecycle:lifecycle-livedata-ktx:$lifecycle"
-implementation "androidx.lifecycle:lifecycle-viewmodel-ktx:$lifecycle"
-    implementation 'com.github.bumptech.glide:glide:4.11.0'
+Jetpack: 
+* ViewModel
+* View Binding 
+* LiveData
+* DataStore - instead of SharedPreferences
 
-- Coroutine, Flow, Async
-- Dagger-Hilt
+DB:
+* Room
+
+Kotlin:
+* Coroutine, Async
+* Flow
+
+ID
+* Dagger-Hilt
+
 Testing:
-- JUnit
-- Mokito, Mockk - for Mocking
-robolectric:robolectric
- "com.google.truth:truth:1.1.2"
+* JUnit
+* Mokito, Mockk - for mocking
+* Robolectric
+* Truth - assertion library from Google
 
-    implementation 'com.google.firebase:firebase-database
-implementation 'com.google.firebase:firebase-firestore:22.1.2'
-    implementation 'com.google.firebase:firebase-auth:20.0.3'
-    implementation 'com.google.firebase:firebase-analytics-ktx:18.0.2'
-    implementation 'com.google.firebase:firebase-crashlytics-ktx:17.4.1'
+Firebase:
+* Database
+* Firestore
+* Auth
+* Analytics
+* Crashlytics
+* Test Lab
 
-    implementation "androidx.room:room-runtime:$room"
-
+Other:
+* Glide
 
 # Weakness of the current project
 * 
