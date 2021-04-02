@@ -6,5 +6,4 @@
 - Dagger-Hilt
 Testing:
 - JUnit
-- Mokito, Mockk - for Mocking 
-Eres
+- Mokito, Mockk - for Mocking
