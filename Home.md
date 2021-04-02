@@ -33,7 +33,7 @@ Firebase:
 
 Other:
 * Glide
-* MotionLayout - animation
+* MotionLayout - for animation
 
 # Strengths of the current project
 * MVVM architecture
