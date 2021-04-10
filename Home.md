@@ -22,8 +22,8 @@ http://eltonio.tilda.ws/political-compass
 
 ### Instruction to Install:
 1. Clone project.
-2. In constants change DB name DB_NAME: from `PoliticalSquare.db` to `PoliticalSquare-test.db`.
-2. Copy `google-service.json` (a test file) from assets to app folder.
+2. In `.../util/ConstUtil.kt`, in the constant DB_NAME change DB name : from `PoliticalSquare.db` to `PoliticalSquare-test.db`.
+2. Copy `google-service.json` (a test file) from `.../assets/` to `.../app/` folder.
 3. Build it!
 
 
