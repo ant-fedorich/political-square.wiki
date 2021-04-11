@@ -1,7 +1,6 @@
-### 1. Got to Firebase console: https://console.firebase.google.com
+### 1. Go to Firebase console: https://console.firebase.google.com
 ### 2. Add a new project or use an existing one. </br> 
-To create a new one </br> \
-Click **Add project** </br> \
+To create a new one, click **Add project** </br> \
 <img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-1.jpg" width="600">
 
 Type a project name, then **Continue**  \
