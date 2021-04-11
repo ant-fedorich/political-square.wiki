@@ -45,6 +45,7 @@ DB:
 Kotlin:
 * Coroutine, Async
 * Flow
+* Delegation
 
 ID
 * Dagger-Hilt
