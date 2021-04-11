@@ -9,7 +9,7 @@ Type a project name, then **Continue**  \
 Then **Continue**  \
 <img src="https://github.com/ant-fedorich/political-square/blob/master/app/src/main/assets/images/setup-firebase-3.jpg" width="400">
 
-Choose the default Google Analytics account \
+Choose the default Google Analytics account, then **Create Project** \
 <img src="https://github.com/ant-fedorich/political-square/blob/master/app/src/main/assets/images/setup-firebase-4.jpg" width="400">
 
 Then **Continue**  \
