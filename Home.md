@@ -16,16 +16,20 @@ http://eltonio.tilda.ws/political-compass
 ### Download
 [Google Play](https://play.google.com/store/apps/details?id=eltonio.projects.politicalsquare)
 
-#### Warning about DB
-> The origin quiz for Ukraine is a property of VoxUkraine.
-> So to build the project use `PoliticalSquare-test.db` in assets instead.
-
 ### Instruction to Install:
-1. Clone project.
-2. In `.../util/ConstUtil.kt`, in the constant DB_NAME change DB name : from `PoliticalSquare.db` to `PoliticalSquare-test.db`.
-2. Copy `google-service.json` (a test file) from `.../assets/` to `.../app/` folder.
-3. Build it!
+1. Clone the project.
+2. Setup DB.
+> The original quiz for Ukraine is a property of VoxUkraine.  
+> So to build the project use `PoliticalSquare-test.db` instead.  
 
+In `.../util/ConstUtil.kt`, in the constant DB_NAME change DB name: from `PoliticalSquare.db` to `PoliticalSquare-test.db`.
+
+3. Setup a Firebase `google-service.json` file. </br>  
+> You should config this file only to run your project on Android Studio (not for using Firebase features)  
+
+See [Setup Firebase to build the Political Square](https://github.com/ant-fedorich/political-square/wiki/Setup-Firebase-to-build-the-Political-Square/_edit)
+
+4. Build it!
 
 ### Features that used in this project:
 Jetpack: 
