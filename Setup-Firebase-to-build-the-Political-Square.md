@@ -4,16 +4,16 @@ To create a new one, click **Add project** </br> \
 <img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-1.jpg" width="600">
 
 Type a project name, then **Continue**  \
-<img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-2.jpg" width="300">
+<img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-2.jpg" width="400">
 
 Then **Continue**  \
-<img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-3.jpg" width="300">
+<img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-3.jpg" width="400">
 
 Choose the default Google Analytics account \
 <img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-4.jpg" width="400">
 
 Then **Continue**  \
-<img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-5.jpg" width="300">
+<img src="https://github.com/ant-fedorich/testproject-public/blob/main/images/setup-firebase-5.jpg" width="200">
 
 ### 3. Add a new Android app
 Click this button...  \
